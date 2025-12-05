@@ -2,8 +2,8 @@
 Esta epic cobre o fluxo de autenticação no sistema, incluindo Login e Criação de Conta
 
 ## US01
-**Título:** Validação de Credenciais e Geração de Token
-**Descrição:**
+- **Título:** Validação de Credenciais e Geração de Token
+- **Descrição:**
 Como usuário registrado, quero realizar login com minhas credenciais (e-mail e senha) para que eu possa acessar as funcionalidades da aplicação.
 
 **Critérios de Aceitação**
@@ -14,8 +14,8 @@ Como usuário registrado, quero realizar login com minhas credenciais (e-mail e 
 
 
 ## US02
-**Título:** Criação de Novo Usuário 
-**Descrição:**
+- **Título:** Criação de Novo Usuário 
+- **Descrição:**
 Como usuário não cadastrado, quero acessar uma tela de cadastro e preencher com meus dados pessoais (username, e-mail, password) para que eu possa criar um conta e ser redirecionado para a página do meu perfil.
 
 **Critérios de Aceitação**
