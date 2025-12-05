@@ -1,7 +1,7 @@
 # EPIC: Autenticação de Usuário
 Esta epic cobre o fluxo de autenticação no sistema, incluindo Login e Criação de Conta
 
-## US 01
+## US01
 **Título:** Validação de Credenciais e Geração de Token
 **Descrição:**
 Como usuário registrado, quero realizar login com minhas credenciais (e-mail e senha) para que eu possa acessar as funcionalidades da aplicação.
@@ -13,7 +13,7 @@ Como usuário registrado, quero realizar login com minhas credenciais (e-mail e 
 * O token deve conter a id do usuário
 
 
-## US 02
+## US02
 **Título:** Criação de Novo Usuário 
 **Descrição:**
 Como usuário não cadastrado, quero acessar uma tela de cadastro e preencher com meus dados pessoais (username, e-mail, password) para que eu possa criar um conta e ser redirecionado para a página do meu perfil.
