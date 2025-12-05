@@ -24,6 +24,4 @@ Como usuário não cadastrado, quero acessar uma tela de cadastro e preencher co
 * O sistema deve validar se a senha possui no mínimo 8 caracteres
 * A senha deve ser armazenada usando bcrypt
 * Em caso de sucesso, o sistema deve retornar HTTP 201 Created e um objeto JSON com o acess_token(JWT) com tempo de expiração de 1 dia e seu user_id, username e e-mail.
-* Em caso de falha (e-mail duplicado, formato inválido) deve retornar http bad request com uma mensagem clara de erro ("E-mail já cadastrado", "formato de e-mail inválido" ou "Senha deve ter no mínimo 8 caracteres")
-
-* 
+* Em caso de falha (e-mail duplicado, formato inválido) deve retornar http Bad Request com uma mensagem clara de erro ("E-mail já cadastrado", "formato de e-mail inválido" ou "Senha deve ter no mínimo 8 caracteres")
