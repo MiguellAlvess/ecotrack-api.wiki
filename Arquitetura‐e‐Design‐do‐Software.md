@@ -1,12 +1,12 @@
 # 7. Arquitetura e Design do Software
 
-Este capítulo apresenta a arquitetura geral do projeto, descrevendo a organização do frontend, backend, banco de dados, API REST e a integração com a Inteligência Artificial. Também são apresentados os principais fluxos de funcionamento do sistema.
+Este capítulo apresenta a arquitetura geral do projeto, descrevendo a organização do frontend, backend, banco de dados e a integração com a inteligência artificial. Também são apresentados os principais fluxos de funcionamento do sistema.
 
 ---
 
 ## 7.1 Visão geral da arquitetura
 
-O sistema segue uma arquitetura de aplicação **web em camadas**, com separação clara de responsabilidades entre:
+O sistema segue uma arquitetura de aplicação web em camadas, com separação clara de responsabilidades entre:
 
 - Frontend (interface com o usuário);
 - Backend (processamento e regras de negócio);
@@ -35,7 +35,7 @@ O backend foi desenvolvido utilizando **Java com Spring Boot**, seguindo uma arq
 As principais camadas são:
 
 - **Controller:** responsável por receber as requisições HTTP, validar dados de entrada e retornar respostas ao cliente;
-- **Domain:** responsável pelas entidades do sistema
+- **Domain:** responsável por representar as entidades do sistema
 - **Service:** responsável pela aplicação das regras de negócio do sistema;
 - **Repository:** responsável pela comunicação com o banco de dados por meio do Spring Data JPA;
 
@@ -101,7 +101,7 @@ Esses services utilizam uma instância de cliente HTTP configurada com autentica
 
 ---
 
-### Hooks Queries e Mutations (React Query)
+### Hooks de Queries e Mutations 
 
 O acesso aos serviços é feito por meio de hooks personalizados, construídos com o **React Query**, responsáveis por:
 
@@ -141,7 +141,7 @@ O fluxo funciona da seguinte forma:
 
 ---
 
-### Contexto de autenticação (AuthContext)
+### Contexto de autenticação 
 
 Foi criado um context de autenticação utilizando a Context API do React, responsável por gerenciar o estado global do usuário logado e controlar o fluxo de autenticação da aplicação.
 
@@ -171,19 +171,36 @@ Esse controle garante:
 
 ## 7.4 Fluxo de autenticação no sistema 
 
-O RecycleMetrics utiliza autenticação baseada em **JWT (JSON Web Token)**.
+A autenticação do projeto é baseada em **JWT (JSON Web Token)**.
 
-O fluxo ocorre da seguinte forma:
+No sistema, **todas as rotas são protegidas por autenticação**, com exceção apenas das rotas de:
 
-1. O usuário realiza login pelo frontend;
-2. O frontend envia e-mail e senha para `POST /api/auth/login`;
-3. O backend valida as credenciais;
-4. O backend gera um token JWT;
-5. O token é retornado ao frontend;
+- Cadastro de usuário
+- Login
+
+Tanto no **login** quanto na **criação de conta**, o usuário já é automaticamente autenticado e recebe o token de acesso.
+
+O fluxo de autenticação ocorre da seguinte forma:
+
+1. O usuário realiza **login** ou **cadastro** pelo frontend;
+2. O frontend envia os dados para:
+   - `POST /api/auth/login` 
+   - `POST /api/users/auth/register` 
+3. O backend valida as credenciais ou os dados do novo usuário;
+4. O backend gera um **token JWT**;
+5. O token é retornado ao frontend junto com os dados do usuário;
 6. O frontend armazena o token localmente;
-7. Em cada requisição protegida, o token é enviado no header `Authorization`;
-8. O backend valida o token antes de processar a requisição;
-9. Caso o token seja inválido, a API retorna erro 401.
+7. Em todas as requisições protegidas, o token é enviado no header:
+   
+   `Authorization: Bearer {token}`
+
+8. O backend intercepta a requisição e valida o token;
+9. Se o token for **válido**, a requisição é processada normalmente;
+10. Se o token for **inválido ou ausente**, a API retorna erro **401 – Não autorizado**.
+
+### Exemplo de fluxo de autenticação no sistema
+
+<img width="1050" height="708" alt="image" src="https://github.com/user-attachments/assets/dacf2cb3-da5c-416d-b72a-b61fa9ab90ef" />
 
 ---
 
@@ -216,21 +233,30 @@ Com essa abordagem, todos os desenvolvedores conseguem:
 
 ---
 
-## 7.6 Arquitetura da Inteligência Artificial
+## 7.6 Integração com inteligência artificial
 
-A funcionalidade de assistente virtual do RecycleMetrics foi construída utilizando:
+A funcionalidade de assistente virtual foi construída utilizando:
 
 - **Spring AI**
 - **OpenAI API**
 
-O fluxo de funcionamento ocorre da seguinte forma:
+Todo o comportamento do assistente é orientado por um **prompt de sistema**, responsável por definir a personalidade, o tom das respostas, as regras de formatação e os limites de escopo da IA.
 
-1. O usuário envia uma pergunta pelo frontend;
-2. A pergunta é enviada ao backend;
-3. O backend valida se a pergunta está dentro do escopo de sustentabilidade;
-4. A pergunta é enviada para a OpenAI;
-5. A resposta é retornada ao backend;
-6. O backend devolve a resposta ao frontend;
-7. O usuário visualiza a resposta no chat.
+### Fluxo de funcionamento
+
+O fluxo de funcionamento do assistente ocorre da seguinte forma:
+
+1. O usuário envia uma pergunta pelo frontend por meio do campo de chat;
+2. A pergunta é enviada ao backend através de uma requisição HTTP POST para a rota `/api/virtual-assistant/prompt`;
+3. O backend recebe a mensagem e a envia ao **ChatClient do Spring AI**, utilizando também a memória de conversa da sessão;
+4. O ChatClient encaminha a pergunta, juntamente com o histórico da conversa e o prompt de sistema, para a **OpenAI**;
+5. A OpenAI processa a solicitação e retorna a resposta gerada;
+6. O backend recebe essa resposta e a encapsula em um objeto de resposta;
+7. O backend devolve a resposta ao frontend;
+8. O usuário visualiza a resposta no chat do sistema.
+
+<img width="1253" height="399" alt="image" src="https://github.com/user-attachments/assets/81f97241-240f-4223-8be4-a60d98b10654" />
+
+
 
 ---
