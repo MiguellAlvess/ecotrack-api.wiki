@@ -6,32 +6,7 @@ A plataforma permite que usuários registrem suas **compras**, acompanhem seus *
 
 ---
 
-## Objetivo do projeto
-
-Desenvolver uma solução tecnológica capaz de:
-
-- Incentivar hábitos sustentáveis
-- Melhorar a separação correta de resíduos
-- Reduzir o consumo excessivo
-- Promover a reciclagem e a reutilização
-- Gerar indicadores ambientais claros e acessíveis
-
----
-
-## Contexto do problema
-
-Famílias, comunidades e pequenas empresas enfrentam dificuldades para:
-
-- Gerenciar corretamente seus resíduos
-- Entender o impacto das suas compras
-- Separar corretamente os materiais
-- Acompanhar a evolução dos seus hábitos de consumo
-
-A **RecycleMetrics** surge como uma ferramenta simples, educativa e acessível para resolver esses problemas.
-
----
-
-## Funcionalidades Principais
+## Funcionalidades principais
 
 * Cadastro e autenticação de usuários  
 * Registro de compras   
