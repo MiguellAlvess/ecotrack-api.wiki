@@ -62,10 +62,12 @@ Os requisitos não funcionais definem as **características de qualidade**, **re
 
 ### 5.2.5 Tecnologias do back-end
 
-- Linguagem/Framework: **Java com Spring Boot**;
+- Linguagem/Framework: **Java 21 com Spring Boot**;
 - Persistência de dados: **Spring Data JPA**;
 - Banco de Dados: **PostgreSQL**;
 - Autenticação: **JWT (JSON Web Token)**;
+- Segurança: **Spring Security**;
+- Documentação: **Swagger**.
 
 ---
 
