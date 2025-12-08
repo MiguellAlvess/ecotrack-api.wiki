@@ -121,7 +121,7 @@ Exemplo de funcionamento:
 
 ---
 
-### Hooks de formulário (React Hook Form + Zod)
+### Hooks de formulário 
 
 Os formulários do sistema são controlados por **hooks personalizados** criados com **React Hook Form** e validações feitas com **Zod**.  
 
