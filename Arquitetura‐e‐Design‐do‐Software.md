@@ -97,7 +97,9 @@ Cada entidade do sistema possui um service específico, como por exemplo:
 - `DisposalService`
 - `VirtualAssistantService`
 
-Esses services utilizam uma instância de cliente HTTP configurada com autenticação (`protectedApi`), permitindo que o token JWT seja enviado automaticamente no header das requisições. Se for o caso da rota não precisar de autenticação é utilizada a instância `publicApi`.
+Esses services utilizam uma instância de cliente HTTP configurada com autenticação (`protectedApi`), permitindo que o token JWT seja enviado automaticamente no header das requisições.  
+
+Quando a rota não exige autenticação, é utilizada a instância `publicApi`, garantindo a separação clara entre rotas públicas e rotas protegidas.
 
 ---
 
@@ -204,7 +206,7 @@ O fluxo de autenticação ocorre da seguinte forma:
 
 ---
 
-## 7.5 Arquitetura do Banco de Dados
+## 7.5 Arquitetura do banco de dados
 
 O sistema utiliza o **PostgreSQL** como banco de dados relacional.
 
