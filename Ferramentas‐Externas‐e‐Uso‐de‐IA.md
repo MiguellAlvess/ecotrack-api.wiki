@@ -1,4 +1,4 @@
-# 13. Ferramentas Externas e Uso de Inteligência Artificial no Projeto
+# 13. Ferramentas externas e uso de inteligência artificial no projeto
 
 Este capítulo tem como objetivo apresentar de forma transparente o uso de ferramentas externas e de inteligência artificial no desenvolvimento do sistema, descrevendo onde foram utilizadas, com qual finalidade, como os resultados foram validados e garantindo a conformidade ética e técnica do projeto, conforme exigido pelos professores.
 
