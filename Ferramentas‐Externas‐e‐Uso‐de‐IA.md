@@ -71,19 +71,3 @@ Todas as definições estruturais do sistema, regras de negócio, arquitetura, s
 A IA foi utilizada exclusivamente como ferramenta de apoio ao processo criativo e correção de pequenos bugs que surgiram eventualmente no desenvolvimento da aplicação.
 
 ---
-
-## 13.6 Modelo de documentação utilizado no projeto
-
-Para a elaboração da documentação do sistema, foi utilizado como base o modelo acadêmico:
-
-**"Documentação de um Produto de Software – Versão 3.0"**  
-Autora: **Profa. Ana Paula Gonçalves Serra**  
-Revisor: **Prof. Fernando Giorno**  
-Ano: **2005**
-
-O documento apresenta uma abordagem estruturada baseada em:
-
-- Engenharia de Software Orientada a Objetos;
-- Notação UML (Unified Modeling Language);
-- Modelos do Processo Unificado Rational (RUP);
-- Organização formal de requisitos, análise, design, implementação, testes e implantação.
