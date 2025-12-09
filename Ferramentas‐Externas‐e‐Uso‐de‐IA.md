@@ -81,8 +81,6 @@ Autora: **Profa. Ana Paula Gonçalves Serra**
 Revisor: **Prof. Fernando Giorno**  
 Ano: **2005**
 
-Este modelo é amplamente utilizado nos cursos de Ciência da Computação, Sistemas de Informação e Processamento de Dados, servindo como referência para trabalhos de graduação (TG) e projetos acadêmicos completos.
-
 O documento apresenta uma abordagem estruturada baseada em:
 
 - Engenharia de Software Orientada a Objetos;
