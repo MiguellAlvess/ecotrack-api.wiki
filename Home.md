@@ -54,7 +54,7 @@ A documentação do RecycleMetrics está organizada nas seguintes seções:
 - [📌 Arquitetura e design do software](Arquitetura-e-Design-do-Software)
 - [📌 Modelo de dados](Modelo-de-Dados)
 - [📌 Implementação](Implementacao)
-- [📌 Implementação](Testes)
+- [📌 Testes](Testes)
 - [📌 Implantação](Implantacao)
 - [📌 Ferramentas externas e uso de IA](Ferramentas-Externas-e-Uso-de-IA)
 
