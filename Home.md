@@ -56,7 +56,7 @@ A documentação do RecycleMetrics está organizada nas seguintes seções:
 - [📌 Testes](Testes)
 - [📌 Implantação](Implantacao)
 - [📌 Manual do Usuário](Manual-do-Usuario)
-- [📌 Uso de Inteligência Artificial](Uso-de-IA)
+- [📌 Ferramentas Externas e Uso de Inteligência Artificial no Projeto](Ferramentas-Externas-e-Uso-de-IA)
 
 ---
 
