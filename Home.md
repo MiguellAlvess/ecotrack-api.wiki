@@ -45,18 +45,17 @@ A plataforma permite que usuários registrem suas **compras**, acompanhem seus *
 
 A documentação do RecycleMetrics está organizada nas seguintes seções:
 
+
 - [📌 Introdução](Introducao)
-- [📌 Descrição Geral do Sistema](Descricao-Geral-do-Sistema)
-- [📌 Regras de Negócio](Regras-de-Negocio)
-- [📌 Requisitos do Sistema](Requisitos-do-Sistema)
-- [📌 Protótipos e Telas](Prototipos-e-Telas)
-- [📌 Arquitetura do Sistema](Arquitetura-do-Sistema)
-- [📌 Modelo de Dados](Modelo-de-Dados)
+- [📌 Descrição geral do sistema](Descricao-Geral-do-Sistema)
+- [📌 Regras de negócio](Regras-de-Negocio)
+- [📌 Requisitos do sistema](Requisitos-do-Sistema)
+- [📌 Protótipos e telas](Prototipos-e-Telas)
+- [📌 Arquitetura e design do software](Arquitetura-e-Design-do-Software)
+- [📌 Modelo de dados](Modelo-de-Dados)
 - [📌 Implementação](Implementacao)
-- [📌 Testes](Testes)
 - [📌 Implantação](Implantacao)
-- [📌 Manual do Usuário](Manual-do-Usuario)
-- [📌 Ferramentas Externas e Uso de Inteligência Artificial no Projeto](Ferramentas-Externas-e-Uso-de-IA)
+- [📌 Ferramentas externas e uso de IA](Ferramentas-Externas-e-Uso-de-IA)
 
 ---
 
