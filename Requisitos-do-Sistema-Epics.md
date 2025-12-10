@@ -8,7 +8,6 @@ Cada epic descreve um conjunto de funcionalidades relacionadas, facilitando plan
 - EPIC 04 - Dashboard
 - EPIC 05 - Chat
 
-***
 
 # EPIC 01 - GESTÃO DE USUÁRIO
 
@@ -86,7 +85,7 @@ Retornar:
     * Status Code 200 e retornar o objeto do usuário alterado
     * Status Code 404 caso usuário não seja encontrado
 
-***
+
 
 # EPIC 02 - GESTÃO DE COMPRAS
 
@@ -194,5 +193,3 @@ Retornar:
     * Status Code 204 caso a exclusão do registro tenha sido efetivada
     * Status Code 404 se a compra não existir ou não pertencer ao usuário autenticado
     * Status Code 500 em caso de erro inesperado
-
-
