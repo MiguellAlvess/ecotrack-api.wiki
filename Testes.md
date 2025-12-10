@@ -93,6 +93,17 @@ Com isso, é possível validar:
 ---
 
 ## 10.6 Cobertura de testes
+**Visão Geral da Cobertura (Jacoco - Projeto Completo)**
+![jacoco todos os testes](https://github.com/user-attachments/assets/b8f44420-fa1d-480d-ad86-9e1913cdbad5)
+
+**Cobertura de Testes - Controllers**
+![jacoco teste controler](https://github.com/user-attachments/assets/b961672f-159f-424f-8a31-0c740feb27ee)
+
+**Cobertura de Testes - Services**
+![jacoco teste service](https://github.com/user-attachments/assets/e5fe46fc-bedd-47bf-b6fb-0144183fc515)
+
+**Resumo da Execução dos Testes (Maven Build)**
+![spring todos os testes](https://github.com/user-attachments/assets/a96ee1fa-2bbb-4ff7-b0b5-34645309073c)
 
 ---
 
