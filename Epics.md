@@ -300,7 +300,7 @@ Retornar:
 
 # EPIC 04 - DASHBOARD
 **US 4.1 – VISUALIZAR DASHBOARD**
-**Descrição:**
+**Descrição:**<br>
 > Como um usuário <br>
 > Quero visualizar um dashboard com métricas atualizadas referentes as minhas compras e descartes<br>
 > Para monitorar minha evolução nos últimos 30 dias e melhorar minha gestão das compras e descartes <br>
