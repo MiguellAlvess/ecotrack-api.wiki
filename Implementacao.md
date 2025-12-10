@@ -49,11 +49,11 @@ Essas ferramentas garantem padronização automática de código, validação an
 
 ---
 
-## 9.2 Organização do Código no frontend
+## 9.2 Organização do código no frontend
 
 A estrutura do frontend foi organizada de forma modular, visando separação de responsabilidades, reutilização de código e fácil manutenção.
 
-### Estrutura Geral
+### Estrutura geral
 
 - `api/`
   - `services/` → Service Layer (comunicação com API)
@@ -91,7 +91,7 @@ Componente → Form Hook → Mutation Hook → Service → API
 
 ---
 
-## 9.3 Organização do Código no Backend
+## 9.3 Organização do código no backend
 
 O backend também foi estruturado em camadas bem definidas dentro do padrão do Spring Boot.
 
