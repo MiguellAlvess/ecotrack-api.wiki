@@ -21,7 +21,7 @@ Antes de iniciar a execução do backend, é necessário ter as seguintes ferram
 
 ---
 
-### 11.1.2 Clonagem do Repositório
+### 11.1.2 Clonagem do repositório
 
 No terminal, execute:
 
