@@ -123,7 +123,7 @@ Nesta interface é possível:
 
 Para visualizar exemplos reais de requisições, respostas e erros retornados pela API, acesse a página:
 
-[Documentação dos Endpoints (Exemplos e Retornos – Swagger)](Documentacao-da-API-(Endpoints,-Exemplos-e-Erros))
+[Documentação dos Endpoints (Exemplos e Retornos – Swagger)](Documenta%C3%A7%C3%A3o-da-API-%28Endpoints%2C-Exemplos-e-Erros%29)
 
 ---
 
