@@ -1,4 +1,4 @@
-#EPIC 01 - GESTÃO DE USUÁRIO
+# EPIC 01 - GESTÃO DE USUÁRIO
 ## US 1.1 – CRIAR CONTA NO SISTEMA 
 **Descrição:**
 _Como um novo usuário_
