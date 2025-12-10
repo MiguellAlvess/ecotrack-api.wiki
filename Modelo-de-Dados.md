@@ -1,6 +1,6 @@
-# 8. Modelo de Dados  
+# 8. Modelo de dados  
 
-Este capítulo apresenta o **modelo de dados do sistema RecycleMetrics**, descrevendo as entidades principais, seus relacionamentos e o diagrama entidade–relacionamento (DER).
+Este capítulo apresenta o modelo de dados do sistema, descrevendo as entidades principais, seus relacionamentos e o diagrama entidade–relacionamento (DER).
 
 ---
 
