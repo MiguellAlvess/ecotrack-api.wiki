@@ -141,7 +141,6 @@ Retornar:
 
 ***
 
-
 **US 2.3 – LISTAR REGISTROS DE COMPRAS**<br>
 **Descrição:**
 > Como um usuário cadastrado<br>
@@ -297,5 +296,42 @@ Retornar:
 * Retornar:
     * Status Code 204 caso a exclusão do registro tenha sido efetivada
     * Status Code 404 se o registro de descarte não existe ou não pertence ao usuário autenticado
+    * Status Code 500 em caso de erro inesperado
+
+# EPIC 04 - DASHBOARD
+**US 3.1 – VISUALIZAR DASHBOARD**
+**Descrição:**
+> Como um usuário <br>
+> Quero visualizar um dashboard com métricas atualizadas referentes as minhas compras e descartes<br>
+> Para acompanhar meu desempenho <br>
+
+**1. Critérios de Aceitação – Front:**
+* O dashboard deve carregar automaticamente ao acessar o sistema após login ou após criação da conta.
+* Exibir cards com métricas principais:
+    * Total de itens comprados 
+    * Total de  itens descartados
+    * Porcentagem de reciclagem (recicláveis, doados, compostagem)
+    * Material mais descartado
+* Exibir gráficos os gráficos:
+    * Gráfico de barras verticais: Comparativo dos materiais das compras nos últimos 30 dias
+    * Gráfico de barras horizontais: Comparativo dos destinos dos descartes mais frequentes nos últimos 30 dias
+* Caso os dados não estejam disponíveis, exibir mensagem: “Você não possui registros cadastrados”
+* Atualizar os dados sempre que o usuário:
+    * Criar um registro de compra/descarte
+    * Atualizar um registro de compra/descarte
+    * Excluir um registro de compra/ descarte
+
+**2. Critérios de Aceitação – Back:**
+* Retornar dados consolidados do usuário no recorte de 30 dias:
+   * Contagem total de itens comprados
+   * Contagem total de itens descartes
+   * Porcentual de itens reciclados (descartes destinados para reciclagem/doação/compostagem/ total de descartes totais)
+   * Material mais descartado
+   * Quantidade de itens comprados agrupados por tipo de material
+   * Quantidade de itens descartados agrupados por destino
+
+* Os dados devem estar atualizados com base nos registros presentes no banco
+Retornar:
+    * Status Code 200 caso quando as métricas forem consultadas com sucesso
     * Status Code 500 em caso de erro inesperado
 
