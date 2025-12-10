@@ -260,7 +260,7 @@ Retornar:
     * Quantidade
     * Tipo de material
     * Destino
-    * Data da compra
+    * Data do descarte
     * Botão de Ações disponíveis: Alterar e Excluir
 * A lista deve ser atualizada automaticamente após:
     * Criar um descarte
