@@ -150,18 +150,18 @@ Esta página apresenta exemplos reais de requisição e resposta obtidos via Swa
 
 **Response – 200 OK**
 
-![alt](https://github.com/user-attachments/assets/5ed7b3ae-3cdc-4f24-9405-c21be54614d6)
+![alt](https://github.com/user-attachments/assets/aa19f59a-c428-42af-bc18-9ebf8a6b33ba)
 
-![alt](https://github.com/user-attachments/assets/63bed549-c38f-42dd-8dcf-ddc36e147ba2)
+![alt](https://github.com/user-attachments/assets/70167309-b898-4577-844c-cbe99d79fe44)
 
 ---
 ### GET /api/purchases/purchases-material-summary-30-days
 
 **Response – 200 OK**
 
-![alt](https://github.com/user-attachments/assets/e1d51178-fa28-4608-bd39-7fe9d8797ce1)
+![alt](https://github.com/user-attachments/assets/eb441539-517f-4e42-aa7a-22e0b84f20e0)
 
-![alt](https://github.com/user-attachments/assets/92014391-9139-4acf-a1e6-ff720411c494)
+![alt](https://github.com/user-attachments/assets/f07a78d4-32c9-42ee-8a18-e94eb5789362)
 
 
 ---
