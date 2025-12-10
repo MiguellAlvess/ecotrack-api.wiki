@@ -143,7 +143,8 @@ Durante a implementação do projeto, foram adotados os seguintes padrões:
 
 O versionamento do projeto seguiu o padrão de **Conventional Commits**, tanto no frontend quanto no backend, utilizando prefixos como:
 
-- `feature`
+- `feat`
+- `test`
 - `fix`
 - `chore`
 - `refactor`
