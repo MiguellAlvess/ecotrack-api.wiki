@@ -2,7 +2,7 @@ Esta página apresenta exemplos reais de requisição e resposta obtidos via Swa
  
 ---
 
-## Auth Controller  
+# Auth Controller  
 
 ---
 
@@ -54,3 +54,110 @@ Esta página apresenta exemplos reais de requisição e resposta obtidos via Swa
 ![alt](https://github.com/user-attachments/assets/d2d1fea2-0b43-4280-b129-405d356dee5d)
 
 ![alt](https://github.com/user-attachments/assets/63b847da-7dd3-4d99-b5a0-15f5f2c7ba68)
+
+---
+
+# Purchase Controller
+
+---
+
+### POST /api/purchases
+
+
+**Request Body**
+
+```json
+{   
+  "purchaseProduct": "Garrafa Pet",
+  "quantity": 2,
+  "materialType": "PLASTIC",
+  "purchaseDate": "2025-12-09"
+}
+```
+
+![alt](https://github.com/user-attachments/assets/759b0017-2537-48ca-88ce-7b0a320e1485)
+
+
+**Response – 201 CREATED**
+
+![alt](https://github.com/user-attachments/assets/89b21cfd-8f30-43a8-8129-44f7fff08907)
+
+**Erro – 400 (Enum inválido)**
+
+![alt](https://github.com/user-attachments/assets/aeefe12b-ace2-41a2-ad7c-e5d132ae7e96)
+
+![alt](https://github.com/user-attachments/assets/0590bc39-fe47-42ed-8e26-f78d91f48f08)
+
+
+### GET /api/purchases
+
+**Response – 200 OK**
+
+![alt](https://github.com/user-attachments/assets/9fba305c-6ccd-4f15-8005-a2eac8b3b1b7)
+
+---
+
+### GET /api/purchases/{purchaseId}
+
+**Response – 200 OK**
+
+![alt](https://github.com/user-attachments/assets/1cb5abc8-0445-42e8-b287-bd4f4d27d2ff)
+
+![alt](https://github.com/user-attachments/assets/ac406b6e-cff1-4d93-bf62-e82dd239be63)
+
+**Erro – 404 (Compra não encontrada)**
+
+![alt](https://github.com/user-attachments/assets/fad1696d-b8ad-4e9f-b667-9db09f835257)
+
+![alt](https://github.com/user-attachments/assets/df12adee-0c15-42e2-890f-4d5de4120bcf)
+
+---
+
+### DELETE /api/purchases/{purchaseId}
+
+**Erro – 404 (ID inexistente)**
+
+![alt](https://github.com/user-attachments/assets/f61c39b6-ab70-4885-9c42-6acac87ee5e7)
+
+![alt](https://github.com/user-attachments/assets/24c21ada-65c3-4e8e-ab8f-ee1b43f6f4a6)
+
+**Response – 204 NO CONTENT**
+
+![alt](https://github.com/user-attachments/assets/217f0b3f-b420-4960-a42f-70bd6ab0187e)
+
+![alt](https://github.com/user-attachments/assets/8f875ae4-67bd-458b-a74d-ea3e9b96e9fa)
+
+---
+
+### PATCH /api/purchases/{purchaseId}
+
+**Response – 200 OK**
+
+![alt](https://github.com/user-attachments/assets/07f1c17a-b0c7-4b32-85f4-259ea9cd1d97)
+
+![alt](https://github.com/user-attachments/assets/4d146da1-1127-4ea8-b410-d7fbbf7eae36)
+
+**Erro – 404 (ID inexistente)**
+
+![alt](https://github.com/user-attachments/assets/f8b2b2da-d3b0-4d62-81ae-8c0417768b61)
+
+![alt](https://github.com/user-attachments/assets/3e8fecfe-4f80-4fbf-86a9-2f626d462b76)
+
+---
+
+### GET /api/purchases/total-itens-purchased-30-days
+
+**Response – 200 OK**
+
+![alt](https://github.com/user-attachments/assets/5ed7b3ae-3cdc-4f24-9405-c21be54614d6)
+
+![alt](https://github.com/user-attachments/assets/63bed549-c38f-42dd-8dcf-ddc36e147ba2)
+
+---
+### GET /api/purchases/purchases-material-summary-30-days
+
+**Response – 200 OK**
+
+![alt](https://github.com/user-attachments/assets/e1d51178-fa28-4608-bd39-7fe9d8797ce1)
+
+![alt](https://github.com/user-attachments/assets/92014391-9139-4acf-a1e6-ff720411c494)
