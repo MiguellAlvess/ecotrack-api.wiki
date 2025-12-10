@@ -1,5 +1,5 @@
 # EPIC 01 - GESTÃO DE USUÁRIO
-### ## US 1.1 – CRIAR CONTA NO SISTEMA 
+### US 1.1 – CRIAR CONTA NO SISTEMA 
 **Descrição:**
 _Como um novo usuário_
 _Quero me cadastrar no RecycleMetrics_
