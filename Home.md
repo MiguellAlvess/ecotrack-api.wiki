@@ -6,41 +6,6 @@ A plataforma permite que usuários registrem suas **compras**, acompanhem seus *
 
 ---
 
-## Principais funcionalidades
-
-* Cadastro e autenticação de usuários  
-* Registro de compras   
-* Registro de descartes 
-* Dashboard com métricas sobre as compras e os descartes do usuário
-* Assistente virtual com IA  
-
----
-
-## Principais tecnologias utilizadas
-
-- **Frontend:** Typescript, React, React Query, TailwindCSS, Shadcn/UI, 
-- **Backend:** Java, SpringBoot
-- **Banco de Dados:** PostgreSQL
-- **API:** REST
-- **Autenticação:** JWT (JSON Web Token)
-- **Inteligência Artificial:** SpringBoot IA + OpenAI API 
-- **Versionamento:** Git e GitHub
-
----
-
-## Visão geral das telas do sistema
-
-- Página de Cadastro
-- Página de Login
-- Página de Compras
-- Página de Descartes
-- Dashboard com indicadores
-- Assistente Virtual com IA
-
-> *Adicionar imagens depois*
-
----
-
 ## Documentação do projeto
 
 A documentação do RecycleMetrics está organizada nas seguintes seções:
