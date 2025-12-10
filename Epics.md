@@ -299,7 +299,7 @@ Retornar:
     * Status Code 500 em caso de erro inesperado
 
 # EPIC 04 - DASHBOARD
-**US 3.1 – VISUALIZAR DASHBOARD**
+**US 4.1 – VISUALIZAR DASHBOARD**
 **Descrição:**
 > Como um usuário <br>
 > Quero visualizar um dashboard com métricas atualizadas referentes as minhas compras e descartes<br>
