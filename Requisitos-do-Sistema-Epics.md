@@ -118,7 +118,7 @@ Retornar:
 **Descrição:**
 > Como usuário<br>
 > Quero alterar uma compra já registrada<br>
-> Para garantir informações ou atualizar detalhes da compra<br>
+> Para garantir as informações corretas<br>
 
 
 **1. Critérios de Aceitação - Front:**
@@ -170,7 +170,7 @@ Retornar:
 
 ***
 
-**US 2.4 – ECLUIR REGISTRO DE COMPRA**<br>
+**US 2.4 – EXCLUIR REGISTRO DE COMPRA**<br>
 **Descrição:**
 > Como um usuário cadastrado<br>
 > Quero excluir uma compra registrada<br>
@@ -191,3 +191,111 @@ Retornar:
     * Status Code 204 caso a exclusão do registro tenha sido efetivada
     * Status Code 404 se a compra não existir ou não pertencer ao usuário autenticado
     * Status Code 500 em caso de erro inesperado
+
+# EPIC 03 - GESTÃO DE DESCARTES
+
+**US 3.1 – CRIAR REGISTRO DE DESCARTE**
+
+**Descrição:**
+> Como um usuário<br>
+> Quero registrar meus resíduos gerados<br>
+> Para acompanhar o impacto das minhas ações de descarte.<br>
+
+
+**1. Critérios de Aceitação - Front**
+* Validar os campos do formulário conforme os requisitos do sistema
+* Exibir mensagens de erro relacionadas a validação do campo do formulário específico
+* Caso aconteça algum erro retornar mensagem  “Erro ao adicionar descarte” 
+* Caso todos os dados sejam válidos e o descarte foi criado com sucesso retornar uma mensagem “Descarte adicionado com sucesso”
+* Atualizar lista de descartes e os dados do dashboard após sucesso.
+
+**2. Critérios de Aceitação - Back**
+* Validar os dados enviados conforme as regras de negócio
+* Caso os dados sejam válidos o registro deve ser salvo ao usuário correspondente
+* Os dados das métricas relacionados aos descartes devem ser atualizados.
+
+* Retornar erros padronizados:
+    * Status code 201 para resíduo criado com sucesso
+    * Status code 400: caso o request tenha campos inválidos
+
+
+***
+**US 3.2 - ALTERAR REGISTRO DE DESCARTE**<br>
+**Descrição:**
+> Como usuário<br>
+> Quero alterar um resíduo já registrado<br>
+> Para garantir informações corretas no registro de descarte<br>
+
+
+**1. Critérios de Aceitação - Front:**
+* Ao clica no botão editar abrirá um modal lateral com um formulário contendo os campos
+* Os dados inseridos devem seguir os mesmos critérios de validação conforme regra de negócio
+* Exibir mensagens de erro específicas abaixo dos campos que contém dados inválidos
+* Caso o registro de resíduo não seja atualizado com sucesso exibir mensagem: “Erro ao atualizar descarte”
+* Em caso de sucesso, atualizar a tabela de resíduos e exibir a mensagem: “Descarte atualizado com sucesso”
+
+**2. Critérios de Aceitação – Back:**
+* Validar os dados recebidos conforme regra de negócio
+* Atualizar os dados de resíduo existente para o usuário autenticado
+* Recalcular e atualizar métricas relacionadas aos descartes.
+Retornar:
+    * Status Code 200 quando o resíduo é atualizado com sucesso.
+    * Status Code 400 se os dados enviados forem inválidos.
+    * Status Code 404 se o resíduo não existir ou não pertencer ao usuário autenticado
+    * Status Code 500 em caso de erro inesperado
+
+
+***
+
+
+**US 2.3 – LISTAR REGISTROS DE DESCARTES**<br>
+**Descrição:**
+> Como um usuário cadastrado<br>
+> Quero visualizar meus descartes registrados<br>
+> Para acompanhar meu histórico<br>
+
+1. **Critérios de Aceitação – Front:**
+* Deve exibir a lista de todas aos descartes cadastrados pelo usuário em uma tabela com os seguintes dados:
+    * Nome do Produto
+    * Quantidade
+    * Tipo de material
+    * Destino
+    * Data da compra
+    * Botão de Ações disponíveis: Alterar e Excluir
+* A lista deve ser atualizada automaticamente após:
+    * Criar um descarte
+    * Atualizar um descarte
+    * Excluir um descarte
+* Caso o usuário não tenha descartes cadastrados mostrar mensagem na tabela: "Nenhuma descarte cadastrado"
+
+2. **Critérios de Aceitação – Back:**
+* Retornar a lista de resíduos pertencente ao usuário autenticado
+* Caso o usuário não tenha resíduos cadastrados enviar uma lista vazia
+* Retornar:
+    * Status Code 200 e retornar a llista de resíduos.
+    * Status Code 500 em caso de erro inesperado
+
+***
+
+**US 3.4 – EXCLUIR REGISTRO DE DESCARTE**<br>
+**Descrição:**
+> Como um usuário cadastrado<br>
+> Quero excluir um descarte registrado<br>
+> Para remover itens que não fazem mais sentido no meu histórico<br>
+
+1. **Critérios de Aceitação – Front:**
+* Ao clicar no botão o registro é removido com sucesso da lista de descartes e a mensagem: “Descarte deletado com sucesso” é exibida.
+* A listagem de resíduos deve ser atualizada automaticamente após a exclusão 
+* Caso o usuário não tenha descartes cadastrados mostrar mensagem na tabela: "Nenhum resíduo cadastrado"
+* Os dados do dashboard devem ser atualizados
+
+2. **Critérios de Aceitação – Back:**
+* Validar que o registro de resíduo existe no banco de dados e pertence ao usuário
+* Remover o registro de descarte do bd
+* Atualizar as métricas relacionadas aos descartes após a exclusão
+
+* Retornar:
+    * Status Code 204 caso a exclusão do registro tenha sido efetivada
+    * Status Code 404 se o registro de descarte não existe ou não pertence ao usuário autenticado
+    * Status Code 500 em caso de erro inesperado
+
