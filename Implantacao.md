@@ -17,7 +17,6 @@ Antes de iniciar a execução do backend, é necessário ter as seguintes ferram
 - **Git**
 - **JDK 21 (Java Development Kit)**  
 - **Docker**  
-- **Docker**  
 - **Chave de API da OpenAI (opcional, para uso do assistente virtual)**
 
 ---
