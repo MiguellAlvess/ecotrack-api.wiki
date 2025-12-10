@@ -121,6 +121,10 @@ Nesta interface é possível:
 - Testar requisições diretamente;
 - Visualizar os modelos de dados.
 
+Para visualizar exemplos reais de requisições, respostas e erros retornados pela API, acesse a página:
+
+[Documentação dos Endpoints (Exemplos e Retornos – Swagger)](wiki/Documentação-da-API-(Endpoints,-Exemplos-e-Erros))
+
 ---
 
 ## 11.2 Implantação do Frontend
