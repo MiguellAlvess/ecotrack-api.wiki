@@ -24,7 +24,8 @@ De forma geral, o funcionamento ocorre da seguinte maneira:
 6. O backend devolve a resposta ao frontend;
 7. O frontend exibe as informações ao usuário.
 
-<img width="956" height="570" alt="image" src="https://github.com/user-attachments/assets/f9ad9821-6122-4d2d-8bce-e04d3b6efc8f" />
+<img width="1193" height="535" alt="image" src="https://github.com/user-attachments/assets/6aecc79b-5dc9-4cf5-9da7-9ee430e06a5f" />
+
 
 ---
 
