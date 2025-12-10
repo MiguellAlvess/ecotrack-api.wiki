@@ -12,7 +12,7 @@ A plataforma permite que usuários registrem suas **compras**, acompanhem seus *
 * Registro de compras   
 * Registro de descartes 
 * Dashboard com métricas sobre as compras e os descartes do usuário
-* Assistente virtual com IA para sustentabilidade  
+* Assistente virtual com IA  
 
 ---
 
