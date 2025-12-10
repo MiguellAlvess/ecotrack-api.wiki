@@ -1,8 +1,8 @@
 # RecycleMetrics
 
-Aplicação web desenvolvida no contexto do **desafio STARTDB 2025**, com foco em **sustentabilidade, consumo consciente e gestão de resíduos**.  
+Aplicação web desenvolvida no contexto do **desafio STARTDB 2025**, com foco em sustentabilidade, consumo consciente e gestão de resíduos.  
 
-A plataforma permite que usuários registrem suas **compras**, acompanhem seus **descartes**, visualizem **métricas ambientais** em um **dashboard interativo** e utilizem um **assistente virtual com Inteligência Artificial** para tirar dúvidas sobre reciclagem, sustentabilidades e assuntos correlatos.
+A plataforma permite que usuários registrem suas compras, acompanhem seus descartes, visualizem métricas ambientais em um dashboard interativo e utilizem um assistente virtual com Inteligência Artificial para tirar dúvidas sobre reciclagem, sustentabilidades e assuntos correlatos.
 
 ---
 
