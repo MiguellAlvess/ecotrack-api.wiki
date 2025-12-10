@@ -115,13 +115,14 @@ Esta página apresenta exemplos reais de requisição e resposta obtidos via Swa
 
 ### DELETE /api/purchases/{purchaseId}
 
-**Erro – 404 (ID inexistente)**
+**Response – 204 NO CONTENT**
 
 ![alt](https://github.com/user-attachments/assets/f61c39b6-ab70-4885-9c42-6acac87ee5e7)
 
 ![alt](https://github.com/user-attachments/assets/24c21ada-65c3-4e8e-ab8f-ee1b43f6f4a6)
 
-**Response – 204 NO CONTENT**
+
+**Erro – 404 (ID inexistente)**
 
 ![alt](https://github.com/user-attachments/assets/217f0b3f-b420-4960-a42f-70bd6ab0187e)
 
@@ -161,3 +162,148 @@ Esta página apresenta exemplos reais de requisição e resposta obtidos via Swa
 ![alt](https://github.com/user-attachments/assets/e1d51178-fa28-4608-bd39-7fe9d8797ce1)
 
 ![alt](https://github.com/user-attachments/assets/92014391-9139-4acf-a1e6-ff720411c494)
+
+
+---
+
+
+# Disposal Controller
+
+---
+
+### POST /api/disposals
+
+
+**Request Body**
+
+```json
+{   
+    "disposalProduct": "Garrafa Pet",
+    "quantity": 5,
+    "materialType": "PLASTIC",
+    "destination": "RECYCLING",
+    "disposalDate": "2025-12-09"
+}
+```
+
+![alt](https://github.com/user-attachments/assets/7bbb99b7-ccd5-416d-a87a-5bb350b50338)
+
+**Response – 201 CREATED**
+
+![alt](https://github.com/user-attachments/assets/34bd12da-5f30-406a-8a8e-7e860734001a)
+
+**Erro – 400 (Enum inválido)**
+
+![alt](https://github.com/user-attachments/assets/128bb162-c9e9-4c4e-868b-96b95c169d3d)
+
+![alt](https://github.com/user-attachments/assets/5dd11ed0-67f7-4fda-85bd-c42c9b53d3d4)
+
+
+### GET /api/disposals
+
+**Response – 200 OK**
+
+![alt](https://github.com/user-attachments/assets/154486bd-8a8b-495c-a9a7-6ae99d3f8a97)
+
+![alt](https://github.com/user-attachments/assets/f94cbba0-bee7-4b4a-9581-9f1df95f086c)
+
+---
+
+### GET /api/disposals/{disposalId}
+
+**Response – 200 OK**
+
+![alt](https://github.com/user-attachments/assets/38e409ae-588d-400a-b446-ee6b3b5904d4)
+
+![alt](https://github.com/user-attachments/assets/92b7f71c-f0a9-4db2-a49e-0af56974aa35)
+
+**Erro – 404 (Descarte não encontrado)**
+
+![alt](https://github.com/user-attachments/assets/7ecbe092-ddc5-4173-adb9-9df72fb0693b)
+
+![alt](https://github.com/user-attachments/assets/0f0730f6-8ebc-41a7-acff-e135b31a3405)
+
+---
+
+### DELETE /api/disposals/{disposalId}
+
+**Response – 204 NO CONTENT**
+
+
+![alt](https://github.com/user-attachments/assets/17b23e9b-217a-464d-81c0-697dd51eb23a)
+
+![alt](https://github.com/user-attachments/assets/5e6036bc-4199-46bb-ad8e-375749215631)
+
+**Erro – 404 (ID inexistente)**
+
+![alt](https://github.com/user-attachments/assets/bcf541a6-4980-4e15-b754-d5256ff25d00)
+
+![alt](https://github.com/user-attachments/assets/bea67558-d4ea-480a-97ca-42ad926796e8)
+
+---
+
+### PATCH /api/disposals/{disposalId}
+
+**Response – 200 OK**
+
+![alt](https://github.com/user-attachments/assets/ea438003-7908-41d7-b16a-2f9d3584863c)
+
+![alt](https://github.com/user-attachments/assets/3b930f6b-615e-4d02-a7f8-894cfb1963d9)
+
+**Erro – 404 (ID inexistente)**
+
+![alt](https://github.com/user-attachments/assets/564bfa19-c8ab-4d82-a2a5-1e7d72105cc0)
+
+![alt](https://github.com/user-attachments/assets/3731d991-ab48-4215-8d35-73a14eae67ea)
+
+---
+
+### GET /api/disposals/total-itens-disposed-30-days
+
+**Response – 200 OK**
+
+![alt](https://github.com/user-attachments/assets/a33dbad5-ffb6-4ab2-82dd-b248847080ef)
+
+![alt](https://github.com/user-attachments/assets/f22eab13-d7ba-4286-b549-009bceecc1c0)
+
+---
+
+### GET /api/disposals/percentage-disposals-items-30-days
+
+**Response – 200 OK**
+
+![alt](https://github.com/user-attachments/assets/43aa5e0b-78eb-4dcc-b466-5243ddfacf25)
+
+![alt](https://github.com/user-attachments/assets/3fe9d147-66d7-471d-b47a-e21b788f3ee6)
+
+---
+
+### GET /api/disposals/disposals-most-discarded-material
+
+**Response – 200 OK**
+
+![alt](https://github.com/user-attachments/assets/0ba1e784-acdb-428a-847d-12b4987b2661)
+
+![alt](https://github.com/user-attachments/assets/0b55b919-f5c8-4f9f-937d-6fde5cc787c9)
+
+---
+
+### GET /api/disposals/disposals-destination-summary-30-days
+
+**Response – 200 OK**
+
+![alt](https://github.com/user-attachments/assets/4c1ad6f2-3c69-4d41-ae9f-b48d4070fbd9)
+
+![alt](https://github.com/user-attachments/assets/612fe49a-202d-4d58-96e0-8994f63fea37)
+
+---
+
+### GET /api/disposals/disposal-most-frequent-destination
+
+**Response – 200 OK**
+
+![alt](https://github.com/user-attachments/assets/d77f55b7-07d0-4185-92ed-07f5b869a6ee)
+
+![alt](https://github.com/user-attachments/assets/519b5628-6f1b-4e78-af10-b132fce2b753)
+
+
