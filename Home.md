@@ -6,7 +6,7 @@ A plataforma permite que usuários registrem suas **compras**, acompanhem seus *
 
 ---
 
-## Funcionalidades principais
+## Principais funcionalidades
 
 * Cadastro e autenticação de usuários  
 * Registro de compras   
