@@ -1,4 +1,4 @@
-As epics representam grandes blocos de funcionalidades do sistema. Cada epic agrupa requisitos e user stories(descrição e critérios de aceitação) que fazem parte de um mesmo objetivo geral.
+As epics representam grandes blocos de funcionalidades do sistema. Cada epic agrupa requisitos em user stories(descrição e critérios de aceitação) que fazem parte de um mesmo objetivo geral.
 
 - EPIC 01 - Gestão de Usuários
 - EPIC 02 - Gestão de Compras
@@ -96,7 +96,7 @@ Retornar:
 
 
 **1. Critérios de Aceitação - Front**
-* Validar os campos do formulário conforme os requisitos do sistema
+* Validar os campos do formulário conforme regras de negócio
 * Exibir mensagens de erro relacionadas a validação do campo do formulário específico
 * Caso aconteça algum erro retornar mensagem  “Erro ao adicionar a compra” 
 * Caso todos os dados sejam válidos e a compra foi criada com sucesso retornar uma mensagem “Compra adicionada com sucesso”
@@ -203,7 +203,7 @@ Retornar:
 
 
 **1. Critérios de Aceitação - Front**
-* Validar os campos do formulário conforme os requisitos do sistema
+* Validar os campos do formulário conforme regras de negócio
 * Exibir mensagens de erro relacionadas a validação do campo do formulário específico
 * Caso aconteça algum erro retornar mensagem  “Erro ao adicionar descarte” 
 * Caso todos os dados sejam válidos e o descarte foi criado com sucesso retornar uma mensagem “Descarte adicionado com sucesso”
