@@ -20,7 +20,8 @@ Os requisitos funcionais especificam as ações que o sistema deve ser capaz de 
 - **Receber orientações sobre sustentabilidade, reciclagem e descarte correto** por meio da IA;
 - Navegar pelo sistema por meio de uma **interface simples, clara e intuitiva**.
 
-Para ver o agrupamento dos requisitos em funcionalidades maiores(Epics), consulte a página de [Epics](Requisitos do Sistema/Epics).
+Para ver o agrupamento dos requisitos em funcionalidades maiores, consulte a página de [EPICS](Requisitos do Sistema/Epics).
+
 ---
 
 ## 5.2 Requisitos Não Funcionais
