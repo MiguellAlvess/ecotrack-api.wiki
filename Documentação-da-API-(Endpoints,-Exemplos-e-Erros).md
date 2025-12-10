@@ -1,6 +1,3 @@
-# Documentação dos Endpoints (Exemplos e Retornos – Swagger)
-
-
 Esta página apresenta exemplos reais de requisição e resposta obtidos via Swagger, incluindo casos de sucesso, erros e comportamentos esperados da API.   
  
 ---
