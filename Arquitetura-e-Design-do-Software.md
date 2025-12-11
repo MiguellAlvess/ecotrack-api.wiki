@@ -203,7 +203,7 @@ O fluxo de autenticação ocorre da seguinte forma:
 
 ### Exemplo de fluxo de autenticação no sistema
 
-<img width="1050" height="708" alt="image" src="https://github.com/user-attachments/assets/dacf2cb3-da5c-416d-b72a-b61fa9ab90ef" />
+<img width="1179" height="677" alt="image" src="https://github.com/user-attachments/assets/3a685c7d-11b0-48d7-8f52-7dff8fae82db" />
 
 ---
 
