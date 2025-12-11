@@ -238,7 +238,7 @@ Esta página apresenta exemplos reais de requisição e resposta obtidos via Swa
 
 ![alt](https://github.com/user-attachments/assets/bcf541a6-4980-4e15-b754-d5256ff25d00)
 
-![alt](https://github.com/user-attachments/assets/bea67558-d4ea-480a-97ca-42ad926796e8)
+![alt](https://github.com/user-attachments/assets/59306adb-4538-4fb9-be00-414cae88526a)
 
 ---
 
