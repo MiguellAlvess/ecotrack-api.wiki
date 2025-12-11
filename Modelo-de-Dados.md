@@ -18,7 +18,7 @@ A seguir está apresentado o Diagrama ER, que representa essas entidades, seus a
 
 ---
 
-## 8.2 Entidades do Sistema  
+## 8.2 Entidades do sistema  
 
 ### USER  
 Entidade responsável por armazenar os dados do usuário, como nome, e-mail e senha.  
