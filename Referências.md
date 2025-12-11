@@ -37,6 +37,8 @@ CONVENTIONAL COMMITS. Especificação oficial. Disponível em: https://www.conve
 
 * BAELDUNG. Java – Iterate Map. Disponível em: https://www.baeldung.com/java-iterate-map
 
+* SERRA, Ana Paula Gonçalves. Documentação de um Produto de Software – Versão 3.0. São Paulo: Universidade São Judas Tadeu, 2005. Documento acadêmico interno.
+
 ---
 
 ##  **Vídeos e Materiais Complementares**
