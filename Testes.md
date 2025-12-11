@@ -42,7 +42,7 @@ Esses testes garantem que os endpoints estejam corretamente integrados com a cam
 
 ## 10.3 Testes da camada de service
 
-Os testes da camada de service foram do tipo **unitário**, utilizando mocks para:
+Os testes da camada de service foram do tipo unitário, utilizando mocks para:
 
 - Repositórios;
 - Mappers;
@@ -72,7 +72,7 @@ Esses testes garantem a consistência dos dados e o correto funcionamento das co
 
 ## 10.5 Teste End-to-End (E2E)
 
-Foi implementado um teste **End-to-End (E2E)** para validar o fluxo completo de **criação de usuário**, desde a requisição HTTP até a persistência real no banco de dados.
+Foi implementado um teste **End-to-End (E2E)** para validar o fluxo completo de criação de usuário, desde a requisição HTTP até a persistência real no banco de dados.
 
 Esse teste utiliza:
 
@@ -81,7 +81,7 @@ Esse teste utiliza:
 - **Banco de dados exclusivo para testes**
 - **Perfil de aplicação separado (`application-it`)**
 
-Para viabilizar esse teste, foi criado um **segundo container Docker exclusivo para ambiente de testes**, garantindo isolamento total do banco de produção.
+Para viabilizar esse teste, foi criado um segundo container Docker exclusivo para ambiente de testes, garantindo isolamento total do banco de produção.
 
 Com isso, é possível validar:
 
