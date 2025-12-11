@@ -8,7 +8,7 @@ Esta seção reúne materiais, frameworks, bibliotecas e fontes conceituais que 
 
 ---
 
-** Artigos e Guias Técnicos**
+**Artigos e Guias Técnicos**
 
 * BAELDUNG. Java – GroupingBy Collector. Disponível em: https://www.baeldung.com/java-groupingby-collector
 
