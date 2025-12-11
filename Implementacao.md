@@ -32,7 +32,16 @@ Este capítulo descreve como o sistema foi implementado na prática, abordando a
 ### Infraestrutura
 
 - Docker
+
 - Docker Compose
+
+- Render (deploy do backend)
+
+- Vercel (deploy do frontend)
+
+- Neon (PostgreSQL serverless em produção)
+
+- GitHub Actions (pipelines de CI/CD)
 
 ### Padronização e qualidade de código
 
