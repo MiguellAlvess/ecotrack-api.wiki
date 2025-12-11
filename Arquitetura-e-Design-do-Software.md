@@ -260,6 +260,29 @@ O fluxo de funcionamento do assistente ocorre da seguinte forma:
 
 <img width="1059" height="400" alt="image" src="https://github.com/user-attachments/assets/d375ff05-4997-4a46-ae88-533b20b493ae" />
 
-
-
 ---
+
+
+## 7.7 Infraestrutura de deploy e ambientes
+
+A arquitetura do sistema também considera a infraestrutura de deploy, contemplando ambientes de desenvolvimento e produção.
+
+Em ambiente de produção, a solução está distribuída da seguinte forma:
+
+- Backend hospedado na plataforma Render;
+
+- Banco de dados PostgreSQL hospedado no Neon;
+
+- Frontend hospedado na Vercel;
+
+Integração entre os serviços realizada por meio de URLs configuradas via variáveis de ambiente.
+
+As pipelines de CI/CD, configuradas no GitHub Actions, são responsáveis por:
+
+- Executar build e testes automatizados do backend e do frontend;
+
+- PadronizaR CÓDIGO
+
+- Acionar o deploy no Render (backend) e na Vercel (frontend) por meio de webhooks;
+
+- Garantir que apenas versões aprovadas (build e testes bem-sucedidos) sejam publicadas em produção.
