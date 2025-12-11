@@ -20,7 +20,9 @@ Esta seção reúne materiais, frameworks, bibliotecas e fontes conceituais que 
 
 * AMIGOSCODE. Spring Boot Full Course. YouTube, 2022. Disponível em: https://www.youtube.com/watch?v=KYNR5js2cXE&t=2369s
 
-* MONTEIRO, João Vitor Souza. Desafio To-Do List (repositório GitHub). Disponível em: https://github.com/JoaoVSMonteiro/desafio-to-to-list
+* MONTEIRO, João Vitor Silva. Desafio To-Do List (repositório GitHub). Disponível em: https://github.com/JoaoVSMonteiro/desafio-to-to-list
+
+* ALVES, Miguel. Finance App API (repositório GitHub). Disponível em: https://github.com/MiguellAlvess/finance-app-api
 
 ---
 
