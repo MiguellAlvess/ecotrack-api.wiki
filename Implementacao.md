@@ -176,10 +176,11 @@ Exemplo:
 Esse fluxo garantiu maior organização, rastreabilidade das tarefas e controle do desenvolvimento.
 
 ### WorkFlow
-O workflow de desenvolvimento adotado segue um fluxo ilustrado na figura abaixo. 
-<img width="656" height="533" alt="image" src="https://github.com/user-attachments/assets/669284f5-4c80-4b4f-9fce-33684886d89a" />
 
-Esse modelo proporciona redução de riscos de bugs, incentiva boas práticas como versionamento adequado e revisão colaborativa, além de garantir que apenas código validado e estável chegue ao ambiente principal do projeto(main).
+O workflow de desenvolvimento adotado segue um fluxo ilustrado na figura abaixo:
+
+<img width="1576" height="460" alt="image" src="https://github.com/user-attachments/assets/f2f97531-69a7-4e1f-b9c7-2811d97b5929" />
+
 
 ---
 
