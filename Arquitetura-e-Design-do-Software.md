@@ -281,8 +281,20 @@ As pipelines de CI/CD, configuradas no GitHub Actions, são responsáveis por:
 
 - Executar build e testes automatizados do backend e do frontend;
 
-- PadronizaR CÓDIGO
+- PadronizaR código
 
 - Acionar o deploy no Render (backend) e na Vercel (frontend) por meio de webhooks;
 
 - Garantir que apenas versões aprovadas (build e testes bem-sucedidos) sejam publicadas em produção.
+
+
+#### Fluxo no frontend:
+
+<img width="759" height="314" alt="image" src="https://github.com/user-attachments/assets/012443de-7696-43eb-a341-d20ddbaaa05e" />
+
+
+#### Fluxo no backend:
+
+<img width="807" height="408" alt="image" src="https://github.com/user-attachments/assets/1329b2f0-b4e4-4f18-97f9-fdbfdb875da0" />
+
+
