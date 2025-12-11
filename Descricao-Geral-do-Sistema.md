@@ -26,7 +26,7 @@ Com base nesses problemas, o sistema atua como uma ferramenta educativa, informa
 
 ---
 
-## 3.3 Quem utiliza o sistema
+## 3.3 Público Alvo
 
 O sistema é voltado, principalmente, para:
 
