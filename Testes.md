@@ -107,8 +107,5 @@ Com isso, é possível validar:
 
 ---
 
-## 10.7 Testes de frontend
-
----
 
 
