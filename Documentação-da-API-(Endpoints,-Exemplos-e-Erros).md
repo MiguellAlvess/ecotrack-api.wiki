@@ -146,22 +146,22 @@ Esta página apresenta exemplos reais de requisição e resposta obtidos via Swa
 
 ---
 
-### GET /api/purchases/total-itens-purchased-30-days
+### GET /api/purchases/dashboard/total-itens-purchased-30-days
 
 **Response – 200 OK**
 
-![alt](https://github.com/user-attachments/assets/aa19f59a-c428-42af-bc18-9ebf8a6b33ba)
+![alt](https://github.com/user-attachments/assets/898371b4-bbc0-46bd-aa37-e02920683791)
 
-![alt](https://github.com/user-attachments/assets/70167309-b898-4577-844c-cbe99d79fe44)
+![alt](https://github.com/user-attachments/assets/14b4584b-a24f-4892-9e04-630c603ec6e8)
 
 ---
-### GET /api/purchases/purchases-material-summary-30-days
+### GET /api/purchases/dashboard/purchases-material-summary-30-days
 
 **Response – 200 OK**
 
-![alt](https://github.com/user-attachments/assets/eb441539-517f-4e42-aa7a-22e0b84f20e0)
+![alt](https://github.com/user-attachments/assets/91cb446d-b964-4f94-af0d-45baa0521d02)
 
-![alt](https://github.com/user-attachments/assets/f07a78d4-32c9-42ee-8a18-e94eb5789362)
+![alt](https://github.com/user-attachments/assets/6e7a067d-ae35-4217-ac29-40e48cccbeb6)
 
 
 ---
@@ -258,52 +258,52 @@ Esta página apresenta exemplos reais de requisição e resposta obtidos via Swa
 
 ---
 
-### GET /api/disposals/total-itens-disposed-30-days
+### GET /api/disposals/dashboard/total-itens-disposed-30-days
 
 **Response – 200 OK**
 
-![alt](https://github.com/user-attachments/assets/a33dbad5-ffb6-4ab2-82dd-b248847080ef)
+![alt](https://github.com/user-attachments/assets/415d5eaf-0279-4d90-9ff1-08eb2aa0a62d)
 
-![alt](https://github.com/user-attachments/assets/f22eab13-d7ba-4286-b549-009bceecc1c0)
+![alt](https://github.com/user-attachments/assets/8db663aa-72c9-4303-b4ff-9c8d8e7b4b44)
 
 ---
 
-### GET /api/disposals/percentage-disposals-items-30-days
+### GET /api/disposals/dashboard/percentage-disposals-items-30-days
 
 **Response – 200 OK**
 
-![alt](https://github.com/user-attachments/assets/43aa5e0b-78eb-4dcc-b466-5243ddfacf25)
+![alt](https://github.com/user-attachments/assets/924937b8-0be4-4e3c-b6ab-106de813acb1)
 
-![alt](https://github.com/user-attachments/assets/3fe9d147-66d7-471d-b47a-e21b788f3ee6)
+![alt](https://github.com/user-attachments/assets/a4dbd186-84dc-442a-a6a9-060f0bbce80f)
 
 ---
 
-### GET /api/disposals/disposals-most-discarded-material
+### GET /api/disposals/dashboard/disposals-most-discarded-material
 
 **Response – 200 OK**
 
-![alt](https://github.com/user-attachments/assets/0ba1e784-acdb-428a-847d-12b4987b2661)
+![alt](https://github.com/user-attachments/assets/91fe56f3-2b4a-415a-8690-e38b31298519)
 
-![alt](https://github.com/user-attachments/assets/0b55b919-f5c8-4f9f-937d-6fde5cc787c9)
+![alt](https://github.com/user-attachments/assets/62f112c1-997d-49d7-9d86-5f7924193bb3)
 
 ---
 
-### GET /api/disposals/disposals-destination-summary-30-days
+### GET /api/disposals/dashboard/disposals-destination-summary-30-days
 
 **Response – 200 OK**
 
-![alt](https://github.com/user-attachments/assets/4c1ad6f2-3c69-4d41-ae9f-b48d4070fbd9)
+![alt](https://github.com/user-attachments/assets/bcffb9e2-1309-4160-9a13-d1737764cd41)
 
-![alt](https://github.com/user-attachments/assets/612fe49a-202d-4d58-96e0-8994f63fea37)
+![alt](https://github.com/user-attachments/assets/3cfe50e4-c48d-4219-9e06-3e9cad2cc66a)
 
 ---
 
-### GET /api/disposals/disposal-most-frequent-destination
+### GET /api/disposals/dashboard/disposal-most-frequent-destination
 
 **Response – 200 OK**
 
-![alt](https://github.com/user-attachments/assets/d77f55b7-07d0-4185-92ed-07f5b869a6ee)
+![alt](https://github.com/user-attachments/assets/fcd34213-c3c3-493c-a5ee-f921830e6d44)
 
-![alt](https://github.com/user-attachments/assets/519b5628-6f1b-4e78-af10-b132fce2b753)
+![alt](https://github.com/user-attachments/assets/b4798558-2fde-4eec-b7dc-65310948caf4)
 
 
