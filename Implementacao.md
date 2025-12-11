@@ -132,6 +132,8 @@ O backend também foi estruturado em camadas bem definidas dentro do padrão do 
 - `resources/`
   - Arquivo de configuração da aplicação
 
+- `test/`
+  - Arquivo de testes da aplicação
 ---
 
 ## 9.4 Padrões adotados no desenvolvimento
