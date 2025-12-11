@@ -43,6 +43,8 @@ CONVENTIONAL COMMITS. Especificação oficial. Disponível em: https://www.conve
 
 * AMIGOSCODE. Spring Boot Full Course. YouTube, 2022. Disponível em: https://www.youtube.com/watch?v=KYNR5js2cXE&t=2369s
 
+* Testes Automatizados na Prática com Spring Boot (curso Udemy) — Aula sobre boas práticas e abordagens de testes automatizados. Disponível em: https://www.udemy.com/course/testes-automatizados-na-pratica-com-spring-boot/learn/lecture/33596888?start=420#overview
+
 * MONTEIRO, João Vitor Silva. Desafio To-Do List (repositório GitHub). Disponível em: https://github.com/JoaoVSMonteiro/desafio-to-to-list
 
 * ALVES, Miguel. Finance App API (repositório GitHub). Disponível em: https://github.com/MiguellAlvess/finance-app-api
