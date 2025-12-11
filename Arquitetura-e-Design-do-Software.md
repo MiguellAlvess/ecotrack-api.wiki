@@ -124,7 +124,7 @@ Exemplo de funcionamento:
 
 ### Hooks de formulário 
 
-Os formulários do sistema são controlados por **hooks personalizados** criados com **React Hook Form** e validações feitas com **Zod**.  
+Os formulários do sistema são controlados por hooks personalizados criados com **React Hook Form** e validações feitas com **Zod**.  
 
 Cada hook de formulário é responsável por:
 
@@ -176,12 +176,12 @@ Esse controle garante:
 
 A autenticação do projeto é baseada em **JWT (JSON Web Token)**.
 
-No sistema, **todas as rotas são protegidas por autenticação**, com exceção apenas das rotas de:
+No sistema, todas as rotas são protegidas por autenticação, com exceção apenas das rotas de:
 
 - Cadastro de usuário
 - Login
 
-Tanto no **login** quanto na **criação de conta**, o usuário já é automaticamente autenticado e recebe o token de acesso.
+Tanto no login quanto na criação de conta, o usuário já é automaticamente autenticado e recebe o token de acesso.
 
 O fluxo de autenticação ocorre da seguinte forma:
 
@@ -198,8 +198,8 @@ O fluxo de autenticação ocorre da seguinte forma:
    `Authorization: Bearer {token}`
 
 8. O backend intercepta a requisição e valida o token;
-9. Se o token for **válido**, a requisição é processada normalmente;
-10. Se o token for **inválido ou ausente**, a API retorna erro **401 – Não autorizado**.
+9. Se o token for válido, a requisição é processada normalmente;
+10. Se o token for inválido ou ausente, a API retorna erro 401 – Não autorizado.
 
 ### Exemplo de fluxo de autenticação no sistema
 
@@ -223,7 +223,7 @@ A persistência dos dados é realizada utilizando o **Spring Data JPA**, com:
 - Relacionamentos entre tabelas;
 - Repositórios para operações de CRUD.
 
-### Uso do Docker Compose no Banco de Dados
+### Uso do Docker Compose no banco de dados
 
 Para facilitar o ambiente de desenvolvimento e padronizar a configuração entre os integrantes da equipe, foi utilizado o **Docker Compose** para subir uma imagem do PostgreSQL em container.
 
@@ -243,7 +243,7 @@ A funcionalidade de assistente virtual foi construída utilizando:
 - **Spring AI**
 - **OpenAI API**
 
-Todo o comportamento do assistente é orientado por um **prompt de sistema**, responsável por definir a personalidade, o tom das respostas, as regras de formatação e os limites de escopo da IA.
+Todo o comportamento do assistente é orientado por um prompt de sistema, responsável por definir a personalidade, o tom das respostas, as regras de formatação e os limites de escopo da IA.
 
 ### Fluxo de funcionamento
 
@@ -258,7 +258,7 @@ O fluxo de funcionamento do assistente ocorre da seguinte forma:
 7. O backend devolve a resposta ao frontend;
 8. O usuário visualiza a resposta no chat do sistema.
 
-<img width="1253" height="399" alt="image" src="https://github.com/user-attachments/assets/81f97241-240f-4223-8be4-a60d98b10654" />
+<img width="1059" height="400" alt="image" src="https://github.com/user-attachments/assets/d375ff05-4997-4a46-ae88-533b20b493ae" />
 
 
 
