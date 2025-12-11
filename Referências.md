@@ -1,6 +1,6 @@
 Esta seção reúne materiais, frameworks, bibliotecas e fontes conceituais que embasaram o desenvolvimento do RecycleMetrics, abrangendo arquitetura, modelagem, práticas de desenvolvimento, design de interface e integração com inteligência artificial.
 
-**Documentação Técnica**
+## **Documentação Técnica (Backend)**
 
 * SPRING. Spring Boot Documentation. Disponível em: https://docs.spring.io/spring-boot/documentation.html
 
@@ -8,7 +8,30 @@ Esta seção reúne materiais, frameworks, bibliotecas e fontes conceituais que 
 
 ---
 
-**Artigos e Guias Técnicos**
+## **Padrões de Desenvolvimento**
+
+CONVENTIONAL COMMITS. Especificação oficial. Disponível em: https://www.conventionalcommits.org/en/v1.0.0/
+
+---
+
+## **Documentação Técnica (Frontend)**
+
+* SHADCN/UI. Installation Docs. Disponível em: https://ui.shadcn.com/docs/installation
+
+* HUSKY. Git Hooks Automation. Disponível em: https://typicode.github.io/husky/
+
+* ZOD. Type-safe Schema Validation. Disponível em: https://zod.dev/
+
+* TAILWINDCSS. Installation via Vite. Disponível em: https://tailwindcss.com/docs/installation/using-vite
+
+* REACT HOOK FORM. Get Started. Disponível em: https://www.react-hook-form.com/get-started/
+
+* REACT QUERY (TanStack Query). Docs. Disponível em: https://handsonreact.com/docs/react-query
+
+* REACT ROUTER. Official Documentation. Disponível em: https://reactrouter.com/home
+---
+
+## **Artigos e Guias Técnicos**
 
 * BAELDUNG. Java – GroupingBy Collector. Disponível em: https://www.baeldung.com/java-groupingby-collector
 
@@ -16,7 +39,7 @@ Esta seção reúne materiais, frameworks, bibliotecas e fontes conceituais que 
 
 ---
 
- **Vídeos e Materiais de Estudo/Apoio**
+##  **Vídeos e Materiais Complementares**
 
 * AMIGOSCODE. Spring Boot Full Course. YouTube, 2022. Disponível em: https://www.youtube.com/watch?v=KYNR5js2cXE&t=2369s
 
@@ -26,7 +49,7 @@ Esta seção reúne materiais, frameworks, bibliotecas e fontes conceituais que 
 
 ---
 
-**Benchmarking**
+## **Benchmarking**
 
 * CATAKI. Plataforma de Conexão com Catadores. Disponível em: https://cataki.org/
 
@@ -34,7 +57,7 @@ Esta seção reúne materiais, frameworks, bibliotecas e fontes conceituais que 
 
 ---
 
-**Livro utilizado**
+## **Livro utilizado**
 
 * NUSSBAUMER KNAFLIC, Cole. Storytelling com dados: um guia sobre visualização de dados para profissionais de negócios. 1. ed. Rio de Janeiro: Alta Books, 2016.
 
